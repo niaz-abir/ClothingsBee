@@ -7,7 +7,8 @@ import { useForm, SubmitHandler } from "react-hook-form";
 import Image from "next/image";
 import image1 from "../../../public/images/neworder (1).jpg";
 import image2 from "../../../public/images/neworder (2).jpg";
-
+import cap_color from "../../../public/images/color (1).jpeg"
+import tshirt_color from "../../../public/images/color (2).jpeg"
 interface TInput {
   user_email: string;
   productType: string;
@@ -81,6 +82,10 @@ const Order = () => {
     <section className="flex flex-col-reverse lg:flex-row gap-4 mt-8 max-w-7xl mx-auto">
       <div className="flex flex-col gap-4 p-4">
         <Image src={image1} height={450} width={450} alt="price" />
+        <h1 className="text-2xl font-bold">T-shirt - Color Options</h1>
+        <Image src={cap_color} height={370} width={400} alt="price" />
+        <h1 className="text-2xl font-bold">Trucker Hats - Color Options</h1>
+        <Image src={tshirt_color} height={370} width={400} alt="price" />
         {/* <Image src={image2} height={450} width={450} alt="price" /> */}
       </div>
       <div>

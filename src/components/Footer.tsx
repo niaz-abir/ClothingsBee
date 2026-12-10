@@ -40,6 +40,7 @@ const Footer = () => {
           <a className="link link-hover text-white">TShirt</a>
           <a className="link link-hover text-white">Delivery</a>
           <a className="link link-hover text-white">Discount</a>
+          <Link href="/refund" className="link link-hover text-white">Refund Policy</Link>
         </nav>
         <nav className="font-semibold text-[16px] text-white">
           <h6 className="font-bold text-white text-[18px]">Company</h6>
